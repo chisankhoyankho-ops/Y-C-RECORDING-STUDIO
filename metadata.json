@@ -1,0 +1,6 @@
+{
+  "name": "Y-C Recording Home Studio",
+  "description": "Premium bilingual music recording and production studio website in Lilongwe, Malawi. Professional sound, creative atmosphere, and artist development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
